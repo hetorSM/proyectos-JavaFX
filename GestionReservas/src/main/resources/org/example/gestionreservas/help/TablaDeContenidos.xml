@@ -1,0 +1,6 @@
+<toc version="1.0">
+    <tocitem text="Aplicacon de reservas ayuda" target="aplicacion">
+        <tocitem text="Ventana Fromulario" target="ventana_principal"/>
+        <tocitem text="Ventana Mostrar datos" target="ventana_secundaria"/>
+    </tocitem>
+</toc>

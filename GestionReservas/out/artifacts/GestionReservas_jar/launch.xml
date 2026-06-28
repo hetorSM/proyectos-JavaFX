@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4jConfig>
+  <dontWrapJar>false</dontWrapJar>
+  <headerType>gui</headerType>
+  <jar>C:\Users\Hector\Documents\Interfaces\GestionReservas\out\artifacts\GestionReservas_jar</jar>
+  <outfile>C:\Users\Hector\Desktop\New Folder\GestorReservas.exe</outfile>
+  <errTitle>Hector Santandreu Martinez</errTitle>
+  <cmdLine></cmdLine>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl></downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>false</stayAlive>
+  <restartOnCrash>false</restartOnCrash>
+  <manifest></manifest>
+  <icon>C:\Users\Hector\Desktop\2DAM\Desarrollo Interfaces\Tema 8\Icono.ico</icon>
+  <jre>
+    <path>%JAVA_HOME%;%PATH%</path>
+    <requiresJdk>false</requiresJdk>
+    <requires64Bit>false</requires64Bit>
+    <minVersion>1.7</minVersion>
+    <maxVersion></maxVersion>
+    <opt>--module-path &quot;C:\Program Files\Java\javafx-sdk-22.0.1\lib&quot;</opt>
+    <opt>--add-modules javafx.controls,javafx.fxml</opt>
+  </jre>
+  <splash>
+    <file>C:\Users\Hector\Documents\Interfaces\GestionReservas\out\artifacts\GestionReservas_jar\LETRA TRABAJO.bmp</file>
+    <waitForWindow>true</waitForWindow>
+    <timeout>60</timeout>
+    <timeoutErr>true</timeoutErr>
+  </splash>
+</launch4jConfig>

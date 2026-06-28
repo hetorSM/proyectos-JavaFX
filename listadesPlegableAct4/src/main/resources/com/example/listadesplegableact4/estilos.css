@@ -1,0 +1,22 @@
+/* Estilo para el ComboBox */
+.combo-box {
+    -fx-font-size: 18px;             /* Tamaño de fuente */
+    -fx-font-family: "Arial";        /* Tipo de fuente */
+    -fx-background-color: #ffffff;   /* Fondo */
+    -fx-border-color: #5a9bd4;       /* Borde */
+    -fx-background-radius: 10px;      /* Bordes redondeados */
+    -fx-border-radius: 10px;          /* Bordes redondeados */
+    -fx-padding: 10px;                /* Relleno interno */
+}
+
+.combo-box .arrow {
+    -fx-background-color: #5a9bd4;   /* Color de fondo de la flecha */
+}
+
+.combo-box-popup .list-cell:filled:hover {
+    -fx-background-color: #d3e3f2;   /* Fondo en hover */
+    -fx-text-fill: #333333;          /* Color del texto */
+}
+
+
+

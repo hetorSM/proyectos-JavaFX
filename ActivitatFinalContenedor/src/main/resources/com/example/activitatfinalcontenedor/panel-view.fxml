@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #00ffd1;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.activitatfinalcontenedor.PanelController">
+   <top>
+      <Label text="Contenedor" BorderPane.alignment="CENTER">
+         <font>
+            <Font size="34.0" />
+         </font>
+         <BorderPane.margin>
+            <Insets top="10.0" />
+         </BorderPane.margin>
+      </Label>
+   </top>
+   <right>
+      <Pane fx:id="imagenContenedor" prefHeight="270.0" prefWidth="230.0" stylesheets="@boton.css" BorderPane.alignment="CENTER">
+         <children>
+            <ImageView fitHeight="216.0" fitWidth="317.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@icons8-trash-bin-64.png" />
+               </image>
+            </ImageView>
+         </children>
+         <BorderPane.margin>
+            <Insets right="20.0" top="30.0" />
+         </BorderPane.margin>
+      </Pane>
+   </right>
+   <bottom>
+      <Button fx:id="azulBoton" alignment="CENTER" mnemonicParsing="false" onAction="#volverPanelPrincipal" prefHeight="44.0" prefWidth="264.0" styleClass="button-blue" stylesheets="@boton.css" text="VOLVER" textAlignment="CENTER" BorderPane.alignment="CENTER">
+         <font>
+            <Font size="24.0" />
+         </font>
+         <BorderPane.margin>
+            <Insets bottom="20.0" />
+         </BorderPane.margin>
+      </Button>
+   </bottom>
+   <center>
+      <Label fx:id="mensageTexto" alignment="CENTER" prefHeight="267.0" prefWidth="527.0" text="Introduce texto" wrapText="true" BorderPane.alignment="CENTER">
+         <font>
+            <Font size="24.0" />
+         </font>
+         <BorderPane.margin>
+            <Insets left="10.0" />
+         </BorderPane.margin>
+      </Label>
+   </center>
+</BorderPane>

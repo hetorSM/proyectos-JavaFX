@@ -1,0 +1,5 @@
+<map version="1.0">
+    <mapID target="aplicacion" url="html/Indice.html" />
+    <mapID target="ventana_principal" url="html/VentanaPrincipal.html" />
+    <mapID target="ventana_secundaria" url="html/VentanaSecundaria.html" />
+</map>

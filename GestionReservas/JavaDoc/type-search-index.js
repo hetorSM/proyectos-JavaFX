@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"org.example.gestionreservas","l":"AppReservas"},{"p":"org.example.gestionreservas","l":"FormularioController"},{"p":"org.example.gestionreservas","l":"MostrarController"},{"p":"org.example.gestionreservas","l":"Registro"}];updateSearchResults();

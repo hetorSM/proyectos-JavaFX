@@ -1,0 +1,6 @@
+
+libreria
+https://opencv.org/releases/
+
+PROYECTO 
+https://drive.google.com/file/d/1kLSQZdQtq-Cc7hQyCUPLPnkqCAPxUuxW/view?usp=sharing
